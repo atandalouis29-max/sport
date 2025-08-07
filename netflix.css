@@ -1,0 +1,36 @@
+#in {
+padding-left: 20%; 
+height: 20px;  
+text-size-adjust: 20px;
+text-decoration-color: red;
+}
+#placeholder {
+text-size-adjust: 50px;
+padding-left: 50px;
+padding-right: 300px;
+margin-top: 20%;
+/* font-size: 100%; */
+border-radius: 5px;
+box-shadow: #fff;
+text-size-adjust: 20px;
+background-color: blanchedalmond;
+/* height: 300px; */
+width: 150px;
+/* margin-left: 300px;
+margin-right: 500px;
+margin: 500px;
+margin-right: 500px; */
+height: 300px;
+/* width: 8%; */
+margin-left: 500px;
+/* margin-bottom: 700px; */
+     
+}
+body{
+    background-image: url(background.jpg);
+    
+}
+input {
+height: 30px;
+
+}

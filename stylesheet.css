@@ -1,0 +1,34 @@
+#text{
+    text-decoration: blue;
+    /* background-color: grey; */
+    text-align: left;
+    text-decoration-color: blue;
+}
+#world {
+    text-align: left;
+}
+#placeholder {
+    text-size-adjust: 50px;
+    padding-left: 50px;
+    padding-right: 300px;
+    margin-top: 20px;
+    /* font-size: 90px; */
+    size: 90px;
+    
+}
+input {
+        width: 30%;
+    height: 30px;
+    border-radius: 4px;
+    outline: none;
+    margin-left: 850px;
+    background-color: aliceblue;
+}
+
+button {
+    background-color: blue;
+        width: 6%;
+    height: 30px;
+    margin-left: 1000px;
+    margin-top: 20px;
+}

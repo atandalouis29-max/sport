@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: brown;
+    color: burlywood;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+ul{
+    display: flex;
+    margin-top: 10px;
+}
+li{
+list-style: none;
+padding: 0 10px;
+}
+a{
+    color: burlywood;
+    text-decoration: none;
+}
+button{
+    padding: 10px;
+    border-radius: 8px;
+    background-color: burlywood;
+    color: brown;
+    border: none;
+}
+    button{
+       background-color: pink
+
+    }
+    #bg-text{
+    position: absolute;
+    top: 0;
+    margin-left: 425px;
+    margin-top: 150px;
+    color: white;
+    line-height: 50px;
+    }
+    #bg-text h1 {
+         font-size: 30px;
+    }
+        
+
+    
+    #about{
+        box-shadow: thistle;
+        width: 400px;
+        height: 400px;
+        padding: 20px;
+        padding-right: 40px;
+        padding-left: 30px;
+        text-align: left 100px;
+    }
+    #sec{
+        display: flex;
+        margin: 20px;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+    #louis {
+        width: 4px;
+        height: 4px;
+        border-radius: 20px;
+    }
+    #house {
+        font-size: 30px;
+    }
+    footer {
+        background-color: brown;
+    }
+    footer img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+    }
+    #foot1 {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+    #foot1 a {
+padding-top: 20px;
+    }
+    .footer-items {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+.footer-item li a:hover {
+    color: white;
+}
+
+.copy {
+    color: white;
+    text-align: center;
+    padding: 10px 0
+    ;
+}
+form {
+    margin: 20px;
+    box-shadow: rgb(red, green, blue);
+    width: 100%;
+    padding: 30px;
+    border-radius: 16px;
+    
+}
+textarea {
+    margin-top: 15px;
+    border-radius: 16px;
+    background-color: brown;
+}
+input {
+    height: 30px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+body {
+background-color: brown;
+}
+louis {
+border-radius: 16px;
+}
+
+
+

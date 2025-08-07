@@ -1,0 +1,170 @@
+
+ul{
+    display: flex;
+    padding: 5px;
+    margin-top: 30px;background-color: navy;
+    text-decoration: color(srgb rgb(235, 160, 22) green blue);
+    justify-content: space-around;
+    height: 50px;
+    padding-top: 25px;
+    color: green;
+}
+#button{
+    height: 7px;
+
+
+}
+body {
+    background-color: black;
+}
+#bg-text {
+    text-decoration: color(srgb red green blue);
+    text-align: center;
+    padding-top: 70px;
+    box-shadow: rgba(182, 17, 17, 0.35) 0px 5px 15px;
+}
+#ip {
+    text-align: center;
+    /* padding-left: 100px; */
+    height: 500px;
+    justify-content: space-between;
+}
+#LO {
+    background-color: brown;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+}
+#ui {
+    background-color: bisque;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+}
+#bg-img {
+    background-color: brown;
+}
+#in {
+    background-color: pink;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+
+}
+#vs {
+    text-decoration: bisque;
+}
+#all {
+    background-color: rgb(8, 8, 8);
+    display: flex;
+    padding: 5px;
+    justify-content: space-around;
+    box-shadow: rgb(190, 10, 10);
+
+}
+#ok {
+    max-width: fit-content;
+    size: 500px;
+}
+#okayy {
+    text-align: center;
+}
+#alrt {
+   /* text-align: right;  */
+    margin-left: 500px;
+}
+#sec {
+  display: flex;
+  margin: 20px;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+#my-pic {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+}
+#about {
+  box-shadow: rgba(182, 17, 17, 0.35) 0px 5px 15px;
+  width: 400px;
+  height: 400px;
+  padding: 20px;
+  text-decoration: white;
+  color: white;
+
+}
+button {
+  padding: 10px;
+  border-radius: 8px;
+  background-color: rgb(41, 41, 85);
+  color: brown;
+  border: none;
+}
+#bot {
+  margin-top: 300px;
+  margin-right: 80px;
+  text-align: right;
+}
+#ALLS {
+    background-color: rgb(8, 8, 8);
+    display: flex;
+    padding: 5px;
+    justify-content: space-around;
+    box-shadow: rgb(190, 10, 10);
+}
+#idan {
+  justify-content: flex-end;
+  justify-content: right;
+  gap: 10px;
+}
+#idans {
+  justify-content: left;
+  margin-left: 100;
+  padding-left: 100;
+  box-shadow: rgba(182, 17, 17, 0.35) 0px 5px 15px;
+  height: 100px;
+  width: 200px;
+}
+  /* button {
+        display: none;
+    } */
+
+  /* nav {
+        display: block;
+    } */
+
+  a {
+    display: none;
+  }
+
+  #bg-text {
+    margin: 100px;
+  }
+
+  #bg-text h1 {
+    font-size: 30px;
+  }
+
+  #foot1 a {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  #foot1 {
+    padding: 0 20px;
+  }
+
+@media (min-width: 780px) {
+  nav {
+    /* background-color: navy; */
+    display: inline;
+    color: white;
+    display: inline;
+    text-align: center;
+    display: inline;
+  }
